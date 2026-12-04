@@ -119,19 +119,89 @@
       </div>
 
       <figure class="final-graph">
-        <!-- STUDENTS: Replace the graph-placeholder div with a figure representing your key finding.
-             You may ask an AI assistant to help you generate HTML for displaying your graph.
-             Insert your graph directly in this HTML file (for example, with an inline SVG chart),
-             so that all project content remains in the four provided files.
-             Do not use AI to write or interpret your scientific conclusion. -->
-        <div class="graph-placeholder">
-          <strong>INSERT YOUR SCIENTIFIC GRAPH HERE</strong>
-          <span>Insert a graph showing the key result discussed in your final conclusion. Replace this placeholder with the graph before publication.</span>
-        </div>
-        <figcaption>Key study finding · Students will add their graph here</figcaption>
-      </figure>
-    </section>
-  </main>
-  <footer>NOVIRA-26 Hospital Research Network · Fictional teaching simulation · No real patient data · Not a clinical recommendation.</footer>
-</body>
-</html>
+        <section class="nv-graph" aria-labelledby="nv-graph-title">
+  <style>
+    .nv-graph { margin: 2rem 0; max-width: 760px; }
+    .nv-graph h3 { margin: 0 0 .25rem; }
+    .nv-graph p.nv-note { margin: 0 0 1rem; opacity: .8; font-size: .95em; }
+    .nv-graph figure { margin: 0 0 1.75rem; }
+    .nv-graph figcaption { font-size: .9em; opacity: .8; margin-top: .4rem; line-height: 1.45; }
+    .nv-graph svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .nv-legend { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+    .nv-legend li { display: flex; align-items: center; gap: .4rem; }
+    .nv-swatch { width: .9rem; height: .9rem; border-radius: 2px; display: inline-block; }
+    .nv-avx { fill: #2a7de1; }
+    .nv-std { fill: #e8871e; }
+    .nv-swatch.nv-avx { background: #2a7de1; }
+    .nv-swatch.nv-std { background: #e8871e; }
+    .nv-graph text { fill: currentColor; font-family: inherit; }
+    .nv-grid { stroke: currentColor; stroke-opacity: .18; stroke-width: 1; }
+    .nv-div { stroke: currentColor; stroke-opacity: .35; stroke-width: 1; stroke-dasharray: 4 4; }
+    .nv-brace { stroke: currentColor; stroke-opacity: .45; stroke-width: 1; }
+    .nv-tick { font-size: 12px; opacity: .7; }
+    .nv-val { font-size: 13px; font-weight: 600; }
+    .nv-cat { font-size: 14px; }
+    .nv-sub { font-size: 12px; opacity: .75; }
+  </style>
+
+  <h3 id="nv-graph-title">Hospitalization rate by treatment, with and without baseline risk</h3>
+  <ul class="nv-legend" aria-label="Legend">
+    <li><span class="nv-swatch nv-avx"></span> AVX-7</li>
+    <li><span class="nv-swatch nv-std"></span> Standard care</li>
+  </ul>
+
+  <figure>
+    <svg viewBox="0 0 640 372" role="img"
+         aria-label="Grouped bar chart of hospitalization percentage. Overall: AVX-7 30.9, standard care 15.7. Low risk: 2.6 versus 9.1. Moderate risk: 16.5 versus 29.1. High risk: 51.3 versus 68.6.">
+        <line x1="56" y1="300.0" x2="620" y2="300.0" class="nv-grid"/>
+        <text x="48" y="304.0" text-anchor="end" class="nv-tick">0%</text>
+        <line x1="56" y1="232.0" x2="620" y2="232.0" class="nv-grid"/>
+        <text x="48" y="236.0" text-anchor="end" class="nv-tick">20%</text>
+        <line x1="56" y1="164.0" x2="620" y2="164.0" class="nv-grid"/>
+        <text x="48" y="168.0" text-anchor="end" class="nv-tick">40%</text>
+        <line x1="56" y1="96.0" x2="620" y2="96.0" class="nv-grid"/>
+        <text x="48" y="100.0" text-anchor="end" class="nv-tick">60%</text>
+        <line x1="56" y1="28.0" x2="620" y2="28.0" class="nv-grid"/>
+        <text x="48" y="32.0" text-anchor="end" class="nv-tick">80%</text>
+        <line x1="197.0" y1="22" x2="197.0" y2="352" class="nv-div"/>
+        <rect x="79.5" y="194.9" width="44" height="105.1" rx="2" class="nv-avx"/>
+        <text x="101.5" y="188.9" text-anchor="middle" class="nv-val">30.9%</text>
+        <rect x="129.5" y="246.6" width="44" height="53.4" rx="2" class="nv-std"/>
+        <text x="151.5" y="240.6" text-anchor="middle" class="nv-val">15.7%</text>
+        <text x="126.5" y="320" text-anchor="middle" class="nv-cat">Overall</text>
+        <rect x="220.5" y="291.2" width="44" height="8.8" rx="2" class="nv-avx"/>
+        <text x="242.5" y="285.2" text-anchor="middle" class="nv-val">2.6%</text>
+        <rect x="270.5" y="269.1" width="44" height="30.9" rx="2" class="nv-std"/>
+        <text x="292.5" y="263.1" text-anchor="middle" class="nv-val">9.1%</text>
+        <text x="267.5" y="320" text-anchor="middle" class="nv-cat">Low risk</text>
+        <rect x="361.5" y="243.9" width="44" height="56.1" rx="2" class="nv-avx"/>
+        <text x="383.5" y="237.9" text-anchor="middle" class="nv-val">16.5%</text>
+        <rect x="411.5" y="201.1" width="44" height="98.9" rx="2" class="nv-std"/>
+        <text x="433.5" y="195.1" text-anchor="middle" class="nv-val">29.1%</text>
+        <text x="408.5" y="320" text-anchor="middle" class="nv-cat">Moderate risk</text>
+        <rect x="502.5" y="125.6" width="44" height="174.4" rx="2" class="nv-avx"/>
+        <text x="524.5" y="119.6" text-anchor="middle" class="nv-val">51.3%</text>
+        <rect x="552.5" y="66.8" width="44" height="233.2" rx="2" class="nv-std"/>
+        <text x="574.5" y="60.8" text-anchor="middle" class="nv-val">68.6%</text>
+        <text x="549.5" y="320" text-anchor="middle" class="nv-cat">High risk</text>
+        <text x="126.5" y="338" text-anchor="middle" class="nv-sub">all patients pooled</text>
+        <text x="408.5" y="338" text-anchor="middle" class="nv-sub">within each baseline-risk group</text>
+        <line x1="207.0" y1="344" x2="610" y2="344" class="nv-brace"/>
+    </svg>
+    <figcaption>Percentage of patients hospitalized, for all patients pooled and then within each baseline-risk group (2,400 synthetic patients).</figcaption>
+  </figure>
+
+  <figure>
+    <svg viewBox="0 0 640 124" role="img"
+         aria-label="Bar chart of the share of high-risk patients in each treatment group: AVX-7 47.3 percent, standard care 3.1 percent.">
+        <text x="110" y="37" text-anchor="end" class="nv-cat">AVX-7</text>
+        <rect x="120" y="18" width="189.2" height="28" rx="2" class="nv-avx"/>
+        <text x="317.2" y="37" class="nv-val">47.3%</text>
+        <text x="110" y="83" text-anchor="end" class="nv-cat">Standard care</text>
+        <rect x="120" y="64" width="12.4" height="28" rx="2" class="nv-std"/>
+        <text x="140.4" y="83" class="nv-val">3.1%</text>
+        <line x1="120" y1="8" x2="120" y2="112" class="nv-grid"/>
+    </svg>
+    <figcaption>Share of patients in each treatment group whose baseline risk was High.</figcaption>
+  </figure>
+
